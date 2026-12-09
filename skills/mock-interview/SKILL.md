@@ -23,13 +23,14 @@ Use PokeBot's tools `start-interview`, `submit-answer` and `end-interview`.
 
 1. Call `start-interview`. Show the first question as PokeBot wrote it, with its number (for example "Question 1 of 5"). Then stop and wait for the user's answer.
 2. When the user answers, call `submit-answer` with the session_id from `start-interview` and the user's answer exactly as they wrote it. Don't correct, shorten, expand or polish it.
-3. Show PokeBot's score, feedback and suggested answer, then the follow-up or next question. Stop and wait again. PokeBot asks at most one follow-up per main question.
+3. Show PokeBot's score, feedback and suggested answer, then the follow-up or next question as PokeBot wrote it, word for word. Stop and wait again. PokeBot asks at most one follow-up per main question.
 4. When PokeBot says that was the last question, or the user asks to stop, call `end-interview` with the same session_id. Show the summary: the overall score, strengths, areas to improve and the recommendation.
 
 ## Rules
 
 - One question at a time. Never answer a question for the user, and never submit anything they didn't write as their answer. If they ask something else, such as to repeat the question, reply without calling `submit-answer`.
 - Show only the scores and feedback PokeBot returned. Don't add scores of your own.
+- Keep the session_id for the whole interview. Starting a new interview uses one of the user's runs, so tell the user before you start another.
 - Interviews are always saved to the user's PokeBot interview history, including the details used to start them (such as resume text) and the user's answers. If the user asks not to save one, tell them this before you start.
 - If PokeBot returns a usage-limit message, show it to the user as it is, including its link, and don't retry.
 - If PokeBot says the session isn't taking answers, offer the summary with `end-interview` (same session_id) or a new interview. If it says the session wasn't found, tell the user and offer to start a new interview.
