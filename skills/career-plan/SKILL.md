@@ -18,7 +18,7 @@ If the user asks for more than one, run each. If it isn't clear which one they w
 ## Steps
 
 1. Run the tool as soon as its required inputs are known. Count what the user has already said, and never ask for it again. For example, "a plan to become a data scientist" gives both the main_goal and the target_role. If a required input is still missing, ask for only that, in one short question. Never ask for optional details; use the defaults. Never invent roles, goals or details.
-2. For `analyze-skill-gap`, never ask for target_level. It is the level of the target role, not the user's own level. If the user names a level, or the target role's title has one ("Senior Data Scientist" is senior), use it. Otherwise use mid. In your reply, tell the user which level you used and that they can ask for another. This is the only input you fill in yourself.
+2. For `analyze-skill-gap`, never ask for target_level. It is the level of the target role, not the user's own level. If the user names a level, or the target role's title has one, use it: Junior, Associate or Intern is entry; Senior is senior; Staff, Principal, Head, Director or VP is lead. Otherwise use mid. In your reply, tell the user which level you used and that they can ask for another. This is the only input you fill in yourself.
 3. Pass optional details the user mentions:
    - career goals: goal_type (short-term, mid-term, long-term or all), industry, priorities;
    - skill gaps: industry, focus_areas (technical, soft, leadership or domain);
