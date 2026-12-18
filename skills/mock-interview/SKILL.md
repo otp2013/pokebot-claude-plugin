@@ -9,7 +9,7 @@ Use PokeBot's tools `start-interview`, `submit-answer` and `end-interview`.
 
 ## Before you start
 
-1. You need three things: the role (position), the seniority (entry, mid, senior, lead or executive) and the interview type (technical, behavioral, resume, job_fit or other). Ask for any the user hasn't given, all in one short message.
+1. You need three things: the role (position), the seniority (entry, mid, senior, lead or executive) and the interview type (technical, behavioral, resume, job_fit or other). Start as soon as you have them and any text the interview type needs (step 4). If any is missing, ask for only what's missing, in one short question, and never ask again for what the user already said.
 2. Pass optional details the user mentions, such as the company, industry, difficulty (easy, medium or hard) or feedback style (encouraging, normal or constructive). Otherwise leave the defaults.
 3. An interview has 3 to 8 main questions (5 by default). If the user asks for fewer or more, use the nearest allowed number and tell them.
 4. Some interview types need text from the user:

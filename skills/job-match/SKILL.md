@@ -7,7 +7,7 @@ description: Check how well a resume matches a job description with PokeBot, giv
 
 Use PokeBot's `match-resume-to-job` tool.
 
-1. You need two texts from the user: their resume and the job description. Use what they pasted or attached in this chat, and ask for anything missing. Never write or guess either text.
+1. You need two texts from the user: their resume and the job description. Use what they pasted or attached in this chat. If one is missing, ask for only that, in one short question, and never ask again for what they already gave. Call the tool as soon as you have both. Never write or guess either text.
 2. Call `match-resume-to-job` with resume_text and job_description. If the user named the job title, pass it as target_job_title.
 3. Show the result as PokeBot returned it: the match score, the covered and missing keywords, and the recommendations. Don't change PokeBot's score or add your own.
 4. If the result has a link to the saved copy, share it.

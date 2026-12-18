@@ -7,7 +7,7 @@ description: Write a cover letter with PokeBot from the user's resume and a job 
 
 Use PokeBot's `generate-cover-letter` tool.
 
-1. You need the user's resume and the job description, as text they pasted or attached in this chat. Ask for anything missing. Never write or guess either text.
+1. You need the user's resume and the job description, as text they pasted or attached in this chat. If one is missing, ask for only that, in one short question, and never ask again for what they already gave. Call the tool as soon as you have both. Never write or guess either text.
 2. Call `generate-cover-letter` with resume_text and job_description.
    - If the user says what the letter is for, set purpose to job-application, internal-transfer, career-change, referral or speculative.
    - If they ask for a tone, pass it as tone, for example "Professional" or "Warm".
