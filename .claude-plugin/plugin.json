@@ -1,7 +1,7 @@
 {
   "name": "pokebot",
   "displayName": "PokeBot.ai Career Coach",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Skills that run PokeBot's career tools in Claude: mock interviews, resume scores, resume-to-job matches, cover letters and career plans, with results saved to your PokeBot account.",
   "author": {
     "name": "PokeBot",
@@ -20,7 +20,7 @@
     "cover-letter",
     "career-planning"
   ],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://pokebot.ai/claude",
   "supportUrl": "https://pokebot.ai/contact",
   "privacyPolicyUrl": "https://pokebot.ai/privacy#claude",
